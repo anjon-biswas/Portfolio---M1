@@ -24,6 +24,23 @@
     border-radius: 5px;
     border: none;
 }
+
+.secondary-bg{
+    background-color: #FFF6F3;
+}
+
+.section-title{
+    font-size: 35px;
+    font-weight: bold;
+    color: #181818;
+}
+
+.section-description{
+    font-size: 18px;
+    color: #757575;
+}
+
+
 /* Header */
 
 .header{
@@ -72,6 +89,7 @@ nav ul{
 .banner-grettings{
     font-size: 45px;
     font-weight: 600;
+    /* margin-bottom: 0px; */
 }
 .banner-content{
     max-width:580px ;
@@ -85,4 +103,55 @@ nav ul{
 }
 .banner-profile-picture{
     width: 580px;
+}
+
+/* Main Styles */
+main{
+    max-width: 1140px;
+    margin:0 auto;
+}
+
+
+/* about styles */
+.about{
+    border-radius: 10px;
+    padding: 130px 150px;
+    text-align: center;
+    margin-top: 130px;
+}
+.item-title{
+    font-weight: 600;
+    color: #757575;
+}
+
+.item-description{
+    font-weight: 800;
+    color: #585757;
+
+}
+.about-items{
+    display: flex;
+    justify-content: space-around;
+}
+
+
+/* What I do Section styles */
+.skills{
+    margin: 100px 150px;
+    text-align: center;
+}
+
+/* skills section style */
+.skills-container{
+    display: flex;
+    gap: 24px;
+}
+
+.skill{
+    padding: 30px;
+    justify-content: space-around;
+    text-align: left;
+    box-shadow: 0px 2px 5px 0px;
+    color: 0% 0% 0% 1%;
+    max-width: 1140px
 }
